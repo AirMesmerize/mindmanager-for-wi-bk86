@@ -1,4 +1,4 @@
-
+premium XMind for Windows Automation | drag-and-drop + attachments offers the most advanced XMind for Windows automation, with drag-and-drop and attachments. Ideal for Windows
 
 
 
